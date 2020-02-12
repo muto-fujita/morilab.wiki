@@ -1,4 +1,4 @@
-# 2to3 が終わったスクリプトのリストです ./clive/db/*.py
+# 2to3 が終わったスクリプトのリスト ./clive/db/*.py
 * control.py
 * database.py
 * pack.py
